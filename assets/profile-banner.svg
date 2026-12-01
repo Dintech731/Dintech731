@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Dintech731 — Code, create, iterate</title>
+  <desc id="desc">A neon gradient banner featuring a code window and abstract circuit patterns.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10152b"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c4b5fd" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#020617" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#glow)" stroke-opacity=".55" stroke-width="2">
+    <path d="M0 62h145l35 35h95M0 250h115l42-42h78M1200 72h-120l-42 42h-90M1200 246h-150l-34-34h-70"/>
+    <path d="M74 0v48l30 30M1128 0v54l-28 28M55 320v-42l26-26M1145 320v-48l-28-28"/>
+  </g>
+  <g fill="#67e8f9">
+    <circle cx="275" cy="97" r="4"/><circle cx="235" cy="208" r="4"/>
+    <circle cx="948" cy="114" r="4"/><circle cx="946" cy="212" r="4"/>
+    <circle cx="104" cy="78" r="3"/><circle cx="1099" cy="82" r="3"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="776" y="70" width="326" height="180" rx="14" fill="#0b1020" stroke="#818cf8" stroke-opacity=".55"/>
+    <path d="M776 103h326" stroke="#334155"/>
+    <circle cx="799" cy="87" r="5" fill="#fb7185"/><circle cx="817" cy="87" r="5" fill="#fbbf24"/><circle cx="835" cy="87" r="5" fill="#34d399"/>
+    <text x="803" y="139" fill="#c4b5fd" font-family="monospace" font-size="17">&lt;developer&gt;</text>
+    <text x="824" y="169" fill="#67e8f9" font-family="monospace" font-size="16">create(ideas);</text>
+    <text x="824" y="197" fill="#a5b4fc" font-family="monospace" font-size="16">while (curious) {</text>
+    <text x="845" y="222" fill="#86efac" font-family="monospace" font-size="16">learn(); build();</text>
+  </g>
+  <text x="100" y="145" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="2">DINTECH731</text>
+  <rect x="102" y="169" width="190" height="4" rx="2" fill="url(#glow)"/>
+  <text x="102" y="212" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="3">CODE  •  CREATE  •  ITERATE</text>
+  <text x="103" y="252" fill="#94a3b8" font-family="monospace" font-size="14">&gt; turning curiosity into code_</text>
+</svg>
